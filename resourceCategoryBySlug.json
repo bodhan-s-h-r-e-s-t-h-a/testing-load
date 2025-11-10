@@ -1,0 +1,8 @@
+{
+  "operationName": "ResourceCategoryBySlug",
+  "variables": {
+    "slug": "early-years"
+  },
+  "query": "query ResourceCategoryBySlug($slug: String!) {\n  resourceCategoryBySlug(slug: $slug) {\n    data {\n      slug\n      name\n      parents {\n        name\n        slug\n        __typename\n      }\n      _id\n      __typename\n    }\n    __typename\n  }\n}"
+}
+

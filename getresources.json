@@ -1,0 +1,19 @@
+{
+    "operationName": "GetResources",
+    "variables": {
+        "input": {
+            "category": [
+                "freebies"
+            ],
+            "limit": 32,
+            "order": "desc",
+            "orderBy": "publishedAt",
+            "page": 0,
+            "searchText": null,
+            "type": [],
+            "yearLevel": [],
+            "learningArea": []
+        }
+    },
+    "query": "query GetResources($input: ResourceListInput!) {\n  getResources(input: $input) {\n    data {\n      _id\n      contentLink\n      coverImages\n      name\n      slug\n      options\n      format\n      yearLevel {\n        name\n        slug\n        __typename\n      }\n      downloadableFiles {\n        fileName\n        fileUrl\n        __typename\n      }\n      __typename\n    }\n    pagination {\n      page\n      total\n      nextPage\n      previousPage\n      limit\n      hasPreviousPage\n      hasNextPage\n      __typename\n    }\n    __typename\n  }\n}"
+}
